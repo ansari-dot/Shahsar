@@ -2,7 +2,7 @@ import { TestimonialCardProps } from "@/types";
 
 export default function TestimonialCard({ testimonial }: TestimonialCardProps) {
     return (
-        <div className="p-6 rounded-lg mx-3 w-96 shrink-0 bg-primary-950/20 border border-primary-900/30 backdrop-blur-sm">
+        <div className="p-4 sm:p-6 rounded-lg mx-2 sm:mx-3 w-80 sm:w-96 shrink-0 bg-primary-950/20 border border-primary-900/30 backdrop-blur-sm">
             <div className="flex items-start gap-3 mb-4">
                 <img 
                     className="size-12 rounded-full border-2 border-primary-600/20" 
@@ -20,7 +20,7 @@ export default function TestimonialCard({ testimonial }: TestimonialCardProps) {
                 </div>
             </div>
             
-            <p className="text-slate-300 text-sm leading-relaxed mb-3">
+            <p className="text-slate-300 text-xs sm:text-sm leading-relaxed mb-2 sm:mb-3">
                 "{testimonial.quote}"
             </p>
             

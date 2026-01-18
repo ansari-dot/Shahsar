@@ -16,7 +16,7 @@ export default function Footer() {
                 {/* Top Section */}
                 <div className="border-b border-slate-700">
                     <div className="max-w-7xl mx-auto px-6 md:px-16 lg:px-24 xl:px-32 py-16">
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
                             {/* Brand Section */}
                             <motion.div 
                                 className="space-y-6"
@@ -96,16 +96,16 @@ export default function Footer() {
 
                 {/* Contact Bar */}
                 <div className="border-b border-slate-700 bg-slate-800/50">
-                    <div className="max-w-7xl mx-auto px-6 md:px-16 lg:px-24 xl:px-32 py-6">
-                        <div className="flex flex-wrap items-center justify-between gap-4">
-                            <div className="flex flex-wrap items-center gap-6 text-sm">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-16 lg:px-24 xl:px-32 py-4 sm:py-6">
+                        <div className="flex flex-col lg:flex-row items-center justify-between gap-4">
+                            <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-sm text-center sm:text-left">
                                 <motion.div 
                                     className="flex items-center gap-2 text-slate-300"
                                     whileHover={{ scale: 1.05 }}
                                     transition={{ duration: 0.2 }}
                                 >
                                     <MailIcon className="size-4 text-slate-400" />
-                                    <span>nakhan.pt@gmail.com</span>
+                                    <span className="text-xs sm:text-sm">nakhan.pt@gmail.com</span>
                                 </motion.div>
                                 <motion.div 
                                     className="flex items-center gap-2 text-slate-300"
@@ -113,7 +113,7 @@ export default function Footer() {
                                     transition={{ duration: 0.2 }}
                                 >
                                     <PhoneIcon className="size-4 text-slate-400" />
-                                    <span>+92 346 866 9887</span>
+                                    <span className="text-xs sm:text-sm">+92 346 866 9887</span>
                                 </motion.div>
                                 <motion.div 
                                     className="flex items-center gap-2 text-slate-300"
@@ -121,16 +121,17 @@ export default function Footer() {
                                     transition={{ duration: 0.2 }}
                                 >
                                     <MapPinIcon className="size-4 text-slate-400" />
-                                    <span>Abbottabad, KPK, Pakistan</span>
+                                    <span className="text-xs sm:text-sm">Abbottabad, KPK, Pakistan</span>
                                 </motion.div>
                             </div>
                             <motion.div
                                 whileHover={{ scale: 1.05 }}
                                 transition={{ duration: 0.2 }}
+                                className="w-full sm:w-auto"
                             >
                                 <Link 
                                     to="/contact" 
-                                    className="px-6 py-2.5 bg-black text-white font-semibold rounded-lg transition-all duration-300 hover:bg-gray-800"
+                                    className="block w-full sm:w-auto px-6 py-2.5 bg-black text-white font-semibold rounded-lg transition-all duration-300 hover:bg-gray-800 text-center"
                                 >
                                     Get Started
                                 </Link>
@@ -141,10 +142,10 @@ export default function Footer() {
 
                 {/* Bottom Bar */}
                 <div className="bg-black/50 backdrop-blur-sm">
-                    <div className="max-w-7xl mx-auto px-6 md:px-16 lg:px-24 xl:px-32 py-6">
-                        <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-400">
-                            <p>&copy; {new Date().getFullYear()} SHAHSAR SOLUTIONS • All Rights Reserved</p>
-                            <div className="flex items-center gap-6">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-16 lg:px-24 xl:px-32 py-4 sm:py-6">
+                        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-400">
+                            <p className="text-center sm:text-left">&copy; {new Date().getFullYear()} SHAHSAR SOLUTIONS • All Rights Reserved</p>
+                            <div className="flex items-center gap-4 sm:gap-6">
                                 <Link to="/privacy" className="hover:text-white transition-colors duration-300">
                                     Privacy Policy
                                 </Link>

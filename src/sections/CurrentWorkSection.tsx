@@ -1,6 +1,6 @@
 'use client'
 import { motion } from "motion/react";
-import { ExternalLinkIcon, CodeIcon, RocketIcon, GithubIcon } from "lucide-react";
+import { ExternalLinkIcon, CodeIcon, RocketIcon } from "lucide-react";
 
 export default function CurrentWorkSection() {
     const projects = [
@@ -31,7 +31,7 @@ export default function CurrentWorkSection() {
     ];
 
     return (
-        <div className="px-4 md:px-16 lg:px-24 xl:px-32 py-20">
+        <div className="px-4 md:px-16 lg:px-24 xl:px-32 py-16 sm:py-20">
             <motion.div
                 initial={{ y: 40, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
@@ -39,10 +39,10 @@ export default function CurrentWorkSection() {
                 transition={{ duration: 0.6 }}
                 className="text-center mb-16"
             >
-                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
                     Currently Working On
                 </h2>
-                <p className="text-lg text-slate-300 max-w-2xl mx-auto">
+                <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto px-4">
                     We're actively developing cutting-edge solutions that push the boundaries of innovation and excellence.
                 </p>
                 <div className="mt-6 inline-flex items-center gap-2 px-4 py-2 bg-green-500/20 border border-green-500/30 rounded-full">
@@ -51,7 +51,7 @@ export default function CurrentWorkSection() {
                 </div>
             </motion.div>
 
-            <div className="grid md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-6 sm:gap-8">
                 {projects.map((project, index) => {
                     const IconComponent = project.icon;
                     return (
@@ -72,7 +72,7 @@ export default function CurrentWorkSection() {
                                 </div>
 
                                 {/* Image */}
-                                <div className="relative h-48 overflow-hidden">
+                                <div className="relative h-40 sm:h-48 overflow-hidden">
                                     <img 
                                         src={project.image} 
                                         alt={project.title}
@@ -82,7 +82,7 @@ export default function CurrentWorkSection() {
                                 </div>
 
                                 {/* Content */}
-                                <div className="p-6">
+                                <div className="p-4 sm:p-6">
                                     <div className="flex items-center gap-3 mb-4">
                                         <div className="p-2 bg-primary-500/20 rounded-lg">
                                             <IconComponent className="w-5 h-5 text-primary-400" />
@@ -92,7 +92,7 @@ export default function CurrentWorkSection() {
                                         </h3>
                                     </div>
                                     
-                                    <p className="text-slate-300 mb-6 line-clamp-2">
+                                    <p className="text-slate-300 mb-4 sm:mb-6 line-clamp-2 text-sm sm:text-base">
                                         {project.description}
                                     </p>
 
@@ -122,12 +122,12 @@ export default function CurrentWorkSection() {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className="mt-16 text-center"
             >
-                <p className="text-slate-400 mb-6">
+                <p className="text-slate-400 mb-4 sm:mb-6 px-4">
                     Want to collaborate or see more of our work?
                 </p>
                 <a
                     href="/contact"
-                    className="inline-flex items-center gap-2 px-6 py-3 bg-primary-600 text-white font-medium rounded-lg hover:bg-primary-700 transition-colors"
+                    className="inline-flex items-center gap-2 px-4 sm:px-6 py-2.5 sm:py-3 bg-primary-600 text-white font-medium rounded-lg hover:bg-primary-700 transition-colors"
                 >
                     Get in Touch
                     <ExternalLinkIcon className="w-4 h-4" />

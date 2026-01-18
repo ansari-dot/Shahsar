@@ -27,8 +27,7 @@ const contactDetails = [
         icon: MapPinIcon,
         title: "Visit Us",
         details: [
-            "Abbottabad, KPK",
-            "Pakistan",
+            "Abbottabad, KPK, Pakistan",
             "Available for remote meetings"
         ]
     },

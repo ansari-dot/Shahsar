@@ -17,7 +17,7 @@ export default function SectionTitle({ text1, text2, text3 }: SectionTitleProps)
             </motion.div>
             
             <motion.h2 
-                className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6"
+                className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 sm:mb-6"
                 initial={{ y: 20, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 viewport={{ once: true }}
@@ -27,7 +27,7 @@ export default function SectionTitle({ text1, text2, text3 }: SectionTitleProps)
             </motion.h2>
             
             <motion.p 
-                className="text-lg text-slate-400 leading-relaxed"
+                className="text-base sm:text-lg text-slate-400 leading-relaxed px-4"
                 initial={{ y: 20, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 viewport={{ once: true }}

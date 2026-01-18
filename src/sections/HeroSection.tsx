@@ -64,14 +64,14 @@ export default function HeroSection() {
             </div>
 
             {/* Slider Indicators */}
-            <div className="absolute top-8 right-8 flex gap-2 z-20">
+            <div className="absolute top-4 right-4 flex gap-2 z-20">
                 {slides.map((_, index) => (
                     <button
                         key={index}
                         onClick={() => setCurrentSlide(index)}
                         className={`w-2 h-2 rounded-full transition-all ${
                             index === currentSlide 
-                                ? 'bg-primary-400 w-8' 
+                                ? 'bg-primary-400 w-6' 
                                 : 'bg-primary-700 hover:bg-primary-600'
                         }`}
                     />
@@ -79,7 +79,7 @@ export default function HeroSection() {
             </div>
 
             {/* Main Content */}
-            <div className="max-w-6xl mx-auto text-center px-6 mt-32 relative z-10">
+            <div className="max-w-6xl mx-auto text-center px-4 sm:px-6 mt-20 relative z-10">
                 <motion.div
                     initial={{ y: 20, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
@@ -91,7 +91,7 @@ export default function HeroSection() {
                 </motion.div>
 
                 <motion.h1 
-                    className="text-6xl md:text-7xl lg:text-8xl font-bold mb-8 tracking-tight"
+                    className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold mb-6 sm:mb-8 tracking-tight"
                     initial={{ y: 30, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
                     transition={{ duration: 0.8, delay: 0.2 }}
@@ -101,7 +101,7 @@ export default function HeroSection() {
                 </motion.h1>
 
                 <motion.p 
-                    className="text-xl md:text-2xl text-slate-400 mb-12 max-w-3xl mx-auto leading-relaxed"
+                    className="text-lg sm:text-xl md:text-2xl text-slate-400 mb-8 sm:mb-12 max-w-3xl mx-auto leading-relaxed px-2"
                     initial={{ y: 30, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
                     transition={{ duration: 0.8, delay: 0.4 }}
@@ -111,14 +111,14 @@ export default function HeroSection() {
                 </motion.p>
 
                 <motion.div 
-                    className="flex flex-wrap items-center justify-center gap-4 mb-16"
+                    className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-12 sm:mb-16 px-4"
                     initial={{ y: 20, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
                     transition={{ duration: 0.8, delay: 0.6 }}
                 >
                     <Link 
                         to="/contact" 
-                        className="group px-8 py-4 bg-black text-white font-semibold rounded-lg transition-all flex items-center gap-2 hover:bg-gray-800"
+                        className="group w-full sm:w-auto px-6 sm:px-8 py-3 sm:py-4 bg-black text-white font-semibold rounded-lg transition-all flex items-center justify-center gap-2 hover:bg-gray-800"
                     >
                         Start Your Project
                         <ArrowRightIcon className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -126,7 +126,7 @@ export default function HeroSection() {
                     
                     <a 
                         href="#features" 
-                        className="px-8 py-4 border border-primary-600/30 hover:border-primary-600 text-white font-semibold rounded-lg transition-all"
+                        className="w-full sm:w-auto px-6 sm:px-8 py-3 sm:py-4 border border-primary-600/30 hover:border-primary-600 text-white font-semibold rounded-lg transition-all text-center"
                     >
                         Explore Services
                     </a>
@@ -134,7 +134,7 @@ export default function HeroSection() {
 
                 {/* Trust Indicators */}
                 <motion.div 
-                    className="flex flex-wrap items-center justify-center gap-12 text-sm"
+                    className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 md:gap-12 text-sm"
                     initial={{ y: 20, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
                     transition={{ duration: 0.6, delay: 0.4 }}
@@ -156,7 +156,7 @@ export default function HeroSection() {
 
             {/* Stats Grid */}
             <motion.div 
-                className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-24 max-w-5xl w-full"
+                className="grid grid-cols-2 gap-4 sm:gap-6 md:gap-8 mt-16 sm:mt-20 md:mt-24 max-w-5xl w-full px-4"
                 initial={{ y: 40, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.8, delay: 0.5 }}
@@ -169,12 +169,12 @@ export default function HeroSection() {
                 ].map((stat, index) => (
                     <div 
                         key={index}
-                        className="text-center p-6 rounded-xl bg-gradient-to-br from-primary-950/20 to-transparent border border-primary-900/20 backdrop-blur-sm"
+                        className="text-center p-4 sm:p-6 rounded-xl bg-gradient-to-br from-primary-950/20 to-transparent border border-primary-900/20 backdrop-blur-sm"
                     >
-                        <div className="text-3xl md:text-4xl font-bold text-primary-400 mb-2">
+                        <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-primary-400 mb-2">
                             {stat.value}
                         </div>
-                        <div className="text-sm text-slate-500">
+                        <div className="text-xs sm:text-sm text-slate-500">
                             {stat.label}
                         </div>
                     </div>

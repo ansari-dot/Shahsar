@@ -4,9 +4,9 @@ import { ArrowRightIcon } from "lucide-react";
 
 export default function CTASection() {
     return (
-        <div className="px-4 md:px-16 lg:px-24 xl:px-32 py-20">
+        <div className="px-4 md:px-16 lg:px-24 xl:px-32 py-16 sm:py-20">
             <motion.div 
-                className="max-w-4xl mx-auto text-center p-12 md:p-16 rounded-2xl bg-gradient-to-br from-primary-900/30 via-primary-950/30 to-transparent border border-primary-800/30 relative overflow-hidden"
+                className="max-w-4xl mx-auto text-center p-8 sm:p-12 md:p-16 rounded-2xl bg-gradient-to-br from-primary-900/30 via-primary-950/30 to-transparent border border-primary-800/30 relative overflow-hidden"
                 initial={{ y: 40, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 viewport={{ once: false }}
@@ -17,7 +17,7 @@ export default function CTASection() {
                 
                 <div className="relative z-10">
                     <motion.h2 
-                        className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6"
+                        className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 sm:mb-6"
                         initial={{ y: 20, opacity: 0 }}
                         whileInView={{ y: 0, opacity: 1 }}
                         viewport={{ once: false }}
@@ -27,7 +27,7 @@ export default function CTASection() {
                     </motion.h2>
                     
                     <motion.p 
-                        className="text-lg text-slate-300 mb-10 max-w-2xl mx-auto"
+                        className="text-base sm:text-lg text-slate-300 mb-6 sm:mb-10 max-w-2xl mx-auto px-4"
                         initial={{ y: 20, opacity: 0 }}
                         whileInView={{ y: 0, opacity: 1 }}
                         viewport={{ once: false }}
@@ -38,7 +38,7 @@ export default function CTASection() {
 
                     <motion.a
                         href="/contact"
-                        className="inline-flex items-center gap-2 px-8 py-4 bg-black text-white font-bold rounded-lg hover:bg-gray-800 transition-all group"
+                        className="inline-flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-4 bg-black text-white font-bold rounded-lg hover:bg-gray-800 transition-all group"
                         initial={{ y: 20, opacity: 0 }}
                         whileInView={{ y: 0, opacity: 1 }}
                         viewport={{ once: false }}

@@ -14,7 +14,7 @@ export default function FeaturesSection() {
             />
             
             {/* Services Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-16 max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mt-12 sm:mt-16 max-w-6xl mx-auto">
                 {featuresData.map((feature: IFeature, index: number) => (
                     <motion.div 
                         key={index}
@@ -24,7 +24,7 @@ export default function FeaturesSection() {
                         transition={{ duration: 0.5, delay: index * 0.1 }}
                         className="group relative"
                     >
-                        <div className="h-full p-8 rounded-xl bg-gradient-to-br from-primary-950/30 to-transparent border border-primary-900/30 hover:border-primary-700/50 transition-all duration-300">
+                        <div className="h-full p-6 sm:p-8 rounded-xl bg-gradient-to-br from-primary-950/30 to-transparent border border-primary-900/30 hover:border-primary-700/50 transition-all duration-300">
                             <div className="mb-5 text-primary-500">
                                 {feature.icon}
                             </div>
@@ -40,7 +40,7 @@ export default function FeaturesSection() {
             </div>
 
             {/* Why Choose Us Section */}
-            <div className="mt-32 max-w-6xl mx-auto">
+            <div className="mt-20 sm:mt-32 max-w-6xl mx-auto">
                 <motion.div
                     initial={{ y: 40, opacity: 0 }}
                     whileInView={{ y: 0, opacity: 1 }}
@@ -48,15 +48,15 @@ export default function FeaturesSection() {
                     transition={{ duration: 0.6 }}
                     className="text-center mb-16"
                 >
-                    <h3 className="text-3xl md:text-4xl font-bold text-white mb-4">
+                    <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">
                         Why Choose SHAHSAR SOLUTIONS?
                     </h3>
-                    <p className="text-lg text-slate-400 max-w-2xl mx-auto">
+                    <p className="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto px-4">
                         We combine technical expertise with creative excellence to deliver solutions that drive real business results.
                     </p>
                 </motion.div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
                     {[
                         {
                             title: "Expert Development Team",
@@ -81,7 +81,7 @@ export default function FeaturesSection() {
                             whileInView={{ x: 0, opacity: 1 }}
                             viewport={{ once: false }}
                             transition={{ duration: 0.6, delay: index * 0.1 }}
-                            className="p-8 rounded-xl bg-gradient-to-br from-primary-950/20 to-transparent border border-primary-900/20"
+                            className="p-6 sm:p-8 rounded-xl bg-gradient-to-br from-primary-950/20 to-transparent border border-primary-900/20"
                         >
                             <h4 className="text-xl font-bold text-white mb-3">
                                 {item.title}

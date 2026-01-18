@@ -2,7 +2,7 @@ import { motion } from "motion/react";
 
 export default function AboutHero() {
     return (
-        <div className="relative px-4 md:px-16 lg:px-24 xl:px-32 pt-32 pb-20">
+        <div className="relative px-4 md:px-16 lg:px-24 xl:px-32 pt-20 sm:pt-24 md:pt-32 pb-16 sm:pb-20">
             {/* Background */}
             <div className="absolute inset-0 -z-10">
                 <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary-600/10 rounded-full blur-3xl"></div>
@@ -10,7 +10,7 @@ export default function AboutHero() {
             </div>
 
             <div className="max-w-6xl mx-auto">
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center">
                     {/* Left Column - Text */}
                     <div>
                         <motion.div
@@ -24,19 +24,19 @@ export default function AboutHero() {
                         </motion.div>
 
                         <motion.h1 
-                            className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6"
+                            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 sm:mb-6"
                             initial={{ y: 20, opacity: 0 }}
                             animate={{ y: 0, opacity: 1 }}
                             transition={{ duration: 0.6, delay: 0.1 }}
                         >
-                            Building the Future of
+                            Building Future of
                             <span className="block bg-gradient-to-r from-primary-500 to-primary-300 text-transparent bg-clip-text">
                                 Digital Innovation
                             </span>
                         </motion.h1>
 
                         <motion.p 
-                            className="text-lg text-slate-400 mb-8 leading-relaxed"
+                            className="text-base sm:text-lg text-slate-400 mb-6 sm:mb-8 leading-relaxed"
                             initial={{ y: 20, opacity: 0 }}
                             animate={{ y: 0, opacity: 1 }}
                             transition={{ duration: 0.6, delay: 0.2 }}
@@ -45,20 +45,20 @@ export default function AboutHero() {
                         </motion.p>
 
                         <motion.div 
-                            className="flex flex-wrap gap-4"
+                            className="flex flex-col sm:flex-row gap-3 sm:gap-4"
                             initial={{ y: 20, opacity: 0 }}
                             animate={{ y: 0, opacity: 1 }}
                             transition={{ duration: 0.6, delay: 0.3 }}
                         >
                             <a 
                                 href="#team" 
-                                className="px-8 py-4 bg-primary-600 hover:bg-primary-700 text-white font-semibold rounded-lg transition-all"
+                                className="px-6 sm:px-8 py-3 sm:py-4 bg-primary-600 hover:bg-primary-700 text-white font-semibold rounded-lg transition-all text-center"
                             >
                                 Meet Our Team
                             </a>
                             <a 
                                 href="/contact" 
-                                className="px-8 py-4 border border-primary-600/30 hover:border-primary-600 text-white font-semibold rounded-lg transition-all"
+                                className="px-6 sm:px-8 py-3 sm:py-4 border border-primary-600/30 hover:border-primary-600 text-white font-semibold rounded-lg transition-all text-center"
                             >
                                 Get in Touch
                             </a>

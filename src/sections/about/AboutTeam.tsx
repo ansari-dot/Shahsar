@@ -31,7 +31,7 @@ const team = [
 
 export default function AboutTeam() {
     return (
-        <div id="team" className="px-4 md:px-16 lg:px-24 xl:px-32 py-20">
+        <div id="team" className="px-4 md:px-16 lg:px-24 xl:px-32 py-16 sm:py-20">
             <div className="max-w-6xl mx-auto">
                 <motion.div
                     initial={{ y: 30, opacity: 0 }}
@@ -40,15 +40,15 @@ export default function AboutTeam() {
                     transition={{ duration: 0.6 }}
                     className="text-center mb-16"
                 >
-                    <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+                    <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">
                         Meet Our Team
                     </h2>
-                    <p className="text-lg text-slate-400 max-w-2xl mx-auto">
+                    <p className="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto px-4">
                         A diverse group of talented professionals working together to deliver excellence
                     </p>
                 </motion.div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
                     {team.map((member, index) => (
                         <motion.div
                             key={index}
@@ -58,21 +58,21 @@ export default function AboutTeam() {
                             transition={{ duration: 0.6, delay: index * 0.1 }}
                             className="group"
                         >
-                            <div className="h-full p-8 rounded-xl bg-gradient-to-br from-primary-950/30 to-transparent border border-primary-900/30 hover:border-primary-700/50 transition-all duration-300">
+                            <div className="h-full p-6 sm:p-8 rounded-xl bg-gradient-to-br from-primary-950/30 to-transparent border border-primary-900/30 hover:border-primary-700/50 transition-all duration-300">
                                 <div className="w-16 h-16 bg-primary-600/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary-600/30 transition-colors">
                                     <member.icon className="w-8 h-8 text-primary-400" />
                                 </div>
-                                <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-primary-400 transition-colors">
+                                <h3 className="text-xl sm:text-2xl font-bold text-white mb-3 group-hover:text-primary-400 transition-colors">
                                     {member.role}
                                 </h3>
                                 <p className="text-slate-400 leading-relaxed mb-6">
                                     {member.description}
                                 </p>
-                                <div className="flex flex-wrap gap-2">
+                                <div className="flex flex-wrap gap-1.5 sm:gap-2">
                                     {member.skills.map((skill, skillIndex) => (
                                         <span 
                                             key={skillIndex}
-                                            className="px-3 py-1 text-xs bg-primary-950/50 border border-primary-800/30 rounded-full text-primary-300"
+                                            className="px-2 sm:px-3 py-1 text-xs bg-primary-950/50 border border-primary-800/30 rounded-full text-primary-300"
                                         >
                                             {skill}
                                         </span>
